@@ -1009,6 +1009,15 @@ config VIDEO_DW9768
 	  capability. This is designed for linear control of
 	  voice coil motors, controlled via I2C serial interface.
 
+config VIDEO_DW9800V
+	tristate "DW9800V lens voice coil support"
+	help
+	  This is a driver for the DW9800V camera lens voice coil.
+	  DW9800V is a 10 bit DAC with +/-130mA output current sink
+	  capability. This is designed for linear control of
+	  bi-directional voice coil motors, controlled via an I2C
+	  serial interface.
+
 config VIDEO_DW9807_VCM
 	tristate "DW9807 lens voice coil support"
 	help
